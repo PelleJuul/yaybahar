@@ -31,3 +31,5 @@ class QuickGui : public Gui
 };
 
 void quickGui(std::function<void()> layout);
+void quickGuiEx(std::function<void(float deltaMs)> layout,
+                std::function<bool(const SDL_Event&)> eventHandler = nullptr);

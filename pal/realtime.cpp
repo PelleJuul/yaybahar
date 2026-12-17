@@ -58,7 +58,7 @@ void Realtime::start(std::function<void(int frames, int channels, float *in, flo
     PaStreamParameters inputParameters;
     PaStreamParameters outputParameters;
     inputParameters.device = Pa_GetDefaultInputDevice();
-    inputParameters.channelCount = 2;
+    inputParameters.channelCount = 1;
     inputParameters.sampleFormat = paFloat32;
     inputParameters.suggestedLatency = 0.005;
     inputParameters.hostApiSpecificStreamInfo = NULL;

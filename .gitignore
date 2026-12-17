@@ -1,0 +1,7 @@
+# Build artifacts
+*.o
+*.d
+yaybahar
+
+# ImGui layout (optional — remove to track window positions)
+imgui.ini
