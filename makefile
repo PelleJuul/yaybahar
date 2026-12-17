@@ -1,6 +1,7 @@
 CPP=clang++
-CPPFLAGS=-std=c++11
-LIBS=-lsdl2 -lportaudio -lsndfile -framework OpenGl
+BREW=/opt/homebrew
+CPPFLAGS=-std=c++11 -I$(BREW)/include -I$(BREW)/include/SDL2
+LIBS=-L$(BREW)/lib -lSDL2 -lportaudio -lsndfile -framework OpenGL
 
 # Uncomment this if you want to debug your app.
 # CPPFLAGS+=-g
